@@ -117,7 +117,7 @@ flowchart TD
 Clone the repository:
 
 ```bash
-git clone https://github.com/yourusername/smart-extract.git
+git clone https://github.com/EyalPasha/smart-extract.git
 cd smart-extract
 ```
 
