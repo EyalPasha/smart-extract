@@ -1,0 +1,17 @@
+# Minimal requirements for smart_extract.py
+
+# PyTorch with CUDA (GPU acceleration on RTX 3070)
+--extra-index-url https://download.pytorch.org/whl/cu121
+torch>=2.0.0
+
+# Fast video decoding
+decord>=0.6.0
+
+# Core video & image processing
+opencv-python>=4.8.0
+numpy>=1.26.0,<2.0.0
+
+# AI Super-Resolution (RealESRGAN)
+realesrgan>=0.3.0
+basicsr>=1.4.2
+

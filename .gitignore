@@ -1,0 +1,29 @@
+# Project files to ignore in Git
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.env
+
+# IDE / editor
+.vscode/
+.idea/
+*.iml
+.DS_Store
+
+# Large media (do not commit raw videos or generated photos)
+photos/
+*.mp4
+*.MP4
+*.mov
+*.MOV
+
+
+photos
+
+__pycache__
+
+IMG_8313.MOV
